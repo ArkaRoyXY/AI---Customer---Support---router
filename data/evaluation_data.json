@@ -1,0 +1,58 @@
+[
+    {
+        "complaint": "My payment was deducted twice.",
+        "category": "Billing",
+        "priority": "Medium",
+        "requires_escalation": false,
+        "department": "Billing Support"
+    },
+    {
+        "complaint": "Someone made an unauthorized payment.",
+        "category": "Billing",
+        "priority": "High",
+        "requires_escalation": false,
+        "department": "Billing Support"
+    },
+    {
+        "complaint": "The application keeps crashing.",
+        "category": "Technical",
+        "priority": "Medium",
+        "requires_escalation": false,
+        "department": "Technical Support"
+    },
+    {
+        "complaint": "I want a refund for my purchase.",
+        "category": "Refund",
+        "priority": "Medium",
+        "requires_escalation": false,
+        "department": "Refund Department"
+    },
+    {
+        "complaint": "I forgot my password.",
+        "category": "Account",
+        "priority": "Medium",
+        "requires_escalation": false,
+        "department": "Account Support"
+    },
+    {
+        "complaint": "What are your business hours?",
+        "category": "General",
+        "priority": "Low",
+        "requires_escalation": false,
+        "department": "General Support"
+    },
+    {
+        "complaint": "Something is wrong.",
+        "category": "General",
+        "priority": "Medium",
+        "requires_escalation": true,
+        "department": "Human Support"
+    },
+    {
+        "complaint": "I need help but don't know what happened.",
+        "category": "General",
+        "priority": "Medium",
+        "requires_escalation": true,
+        "department": "Human Support"
+    }
+]

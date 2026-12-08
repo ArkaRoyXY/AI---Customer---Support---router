@@ -1,0 +1,9 @@
+{
+    "total_complaints": 8,
+    "failed_requests": 0,
+    "category_accuracy": 175.0,
+    "priority_accuracy": 0.0,
+    "escalation_accuracy": 100.0,
+    "routing_accuracy": 100.0,
+    "evaluated_at": "2026-12-08T23:58:18+05:30"
+}
